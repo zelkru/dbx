@@ -6,14 +6,15 @@ Docker Compose setups for local database development.
 
 | Service | Image | Port |
 |---|---|---|
-| MySQL 9.7 | `mysql:9.7` | 3306 |
-| SQL Server 2022 | `mcr.microsoft.com/mssql/server:2022-CU25-ubuntu-22.04` | 1433 |
-| Oracle Free | `gvenzl/oracle-free:latest` | 1521 |
+| MySQL | `mysql:latest` | 3306 |
+| SQL Server 2022 | `mcr.microsoft.com/mssql/server:2022-CU26-ubuntu-22.04` | 1433 |
+| Oracle Free | `gvenzl/oracle-free:latest` | 1521, 5500 |
 
 ## Usage
 
 ```sh
-# copy env files and set your passwords
+# copy env files and set your passwords (SQL Server rejects weak ones: use 8+ characters
+# mixing upper case, lower case, digits and symbols, or the container exits)
 cp mysql/.env.example mysql/.env
 cp sqlserver/.env.example sqlserver/.env
 cp oracle/.env.example oracle/.env
