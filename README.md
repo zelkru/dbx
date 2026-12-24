@@ -1,4 +1,4 @@
-# datastack
+# data
 
 Docker Compose setups for local database development.
 
