@@ -1,4 +1,4 @@
-# data
+# dbx
 
 Docker Compose setups for local database development.
 
